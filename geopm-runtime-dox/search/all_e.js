@@ -12,7 +12,7 @@ var searchData=
   ['open_9',['open',['../classgeopm_1_1_endpoint_imp.html#acaf1073210f1ebf47a3ea61c9f51df7c',1,'geopm::EndpointImp::open()'],['../classgeopm_1_1_endpoint.html#a27865754f9c451d7c46c520cdba73bf3',1,'geopm::Endpoint::open()']]],
   ['open_20power_20manager_10',['GEOPM - Global Extensible Open Power Manager',['..//home/runner/work/geopm/geopm/README.md#autotoc_md0',1,'']]],
   ['operation_11',['STATE MACHINE OPERATION',['../classgeopm_1_1_edit_dist_epoch_record_filter.html#autotoc_md13',1,'']]],
-  ['operator_28_29_12',['operator()',['../classgeopm_1_1_dense_layer.html#afec8573029de337d90687a7add753b06',1,'geopm::DenseLayer::operator()()'],['../classgeopm_1_1_local_neural_net.html#afd350db72a0f8f8417a455c43d90c250',1,'geopm::LocalNeuralNet::operator()()']]],
+  ['operator_28_29_12',['operator()',['../structgeopm_1_1_aligned_deleter.html#acbca2b4956dfdbb97102be84e0cc4474',1,'geopm::AlignedDeleter::operator()()'],['../classgeopm_1_1_dense_layer.html#afec8573029de337d90687a7add753b06',1,'geopm::DenseLayer::operator()()'],['../classgeopm_1_1_local_neural_net.html#afd350db72a0f8f8417a455c43d90c250',1,'geopm::LocalNeuralNet::operator()()']]],
   ['operator_2a_13',['operator*',['../classgeopm_1_1_tensor_one_d.html#a949f878242d508aaae5f94c43d27212f',1,'geopm::TensorOneD::operator*()'],['../classgeopm_1_1_tensor_two_d.html#ab4d4d28a97ffd25bc0b0e8d9c1e386e5',1,'geopm::TensorTwoD::operator*()']]],
   ['operator_2b_14',['operator+',['../classgeopm_1_1_tensor_one_d.html#a517e2eeb1e5441107dd251ccc2d836c4',1,'geopm::TensorOneD']]],
   ['operator_2d_15',['operator-',['../classgeopm_1_1_tensor_one_d.html#ac25cb2e17a0ee5c745e3b28293148534',1,'geopm::TensorOneD']]],
