@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['host_0',['host',['../structgeopm_1_1_stats_collector_1_1report__s.html#a432fe64331619bc52997aee8433bc026',1,'geopm::StatsCollector::report_s::host'],['../structgeopm__report__s.html#aeebdc4df6f7fbeb978e3def72a4c9a37',1,'geopm_report_s::host']]]
+  ['format_5ffunction_0',['format_function',['../structgeopm_1_1_sysfs_driver_1_1properties__s.html#a518bcf427485c0ae7f2d46e5847af373',1,'geopm::SysfsDriver::properties_s']]]
 ];
